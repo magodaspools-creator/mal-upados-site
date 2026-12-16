@@ -210,7 +210,7 @@
     }
   },
   "2026-12-16": {
-    "captured_at": "2026-12-16T04:38:45.397117Z",
+    "captured_at": "2026-12-16T19:46:10.236654Z",
     "world": "Jadebra",
     "members": {
       "Tenshoku": {
@@ -232,8 +232,8 @@
         "experience_source": "TibiaData/highscores"
       },
       "Javali do Batidao": {
-        "level": 585,
-        "experience": 3314688565,
+        "level": 586,
+        "experience": 3322587672,
         "experience_exact": true,
         "experience_source": "TibiaData/highscores"
       },
@@ -256,7 +256,7 @@
         "experience_source": null
       },
       "Cotrijal": {
-        "level": 263,
+        "level": 268,
         "experience": null,
         "experience_exact": false,
         "experience_source": null
@@ -268,14 +268,14 @@
         "experience_source": null
       },
       "Dolly Benzetacil": {
-        "level": 266,
+        "level": 269,
         "experience": null,
         "experience_exact": false,
         "experience_source": null
       },
       "Ed Tomasio": {
-        "level": 465,
-        "experience": 1658699345,
+        "level": 467,
+        "experience": 1679986031,
         "experience_exact": true,
         "experience_source": "TibiaData/highscores"
       },
@@ -286,7 +286,7 @@
         "experience_source": null
       },
       "Jovinin": {
-        "level": 190,
+        "level": 191,
         "experience": null,
         "experience_exact": false,
         "experience_source": null
@@ -322,20 +322,20 @@
         "experience_source": null
       },
       "Professor of Solera": {
-        "level": 491,
-        "experience": 1959525286,
+        "level": 492,
+        "experience": 1960990895,
         "experience_exact": true,
         "experience_source": "TibiaData/highscores"
       },
       "Sapozilla": {
-        "level": 290,
+        "level": 295,
         "experience": null,
         "experience_exact": false,
         "experience_source": null
       },
       "Shutt Down": {
-        "level": 487,
-        "experience": 1903255401,
+        "level": 489,
+        "experience": 1925184311,
         "experience_exact": true,
         "experience_source": "TibiaData/highscores"
       },
@@ -382,7 +382,7 @@
         "experience_source": null
       },
       "Pluza Thunda": {
-        "level": 208,
+        "level": 214,
         "experience": null,
         "experience_exact": false,
         "experience_source": null
@@ -401,7 +401,7 @@
       },
       "Jeffer": {
         "level": 609,
-        "experience": 3730852491,
+        "experience": 3731979604,
         "experience_exact": true,
         "experience_source": "TibiaData/highscores"
       },
@@ -413,6 +413,12 @@
       },
       "Radzera": {
         "level": 255,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Rare Patezin": {
+        "level": 101,
         "experience": null,
         "experience_exact": false,
         "experience_source": null
