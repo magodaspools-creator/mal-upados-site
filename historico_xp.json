@@ -1,220 +1,4 @@
 {
-  "2026-12-16": {
-    "captured_at": "2026-12-16T19:46:10.236654Z",
-    "world": "Jadebra",
-    "members": {
-      "Tenshoku": {
-        "level": 630,
-        "experience": 4129075210,
-        "experience_exact": true,
-        "experience_source": "TibiaData/highscores"
-      },
-      "Bella Longuinho": {
-        "level": 232,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Chines Protetor": {
-        "level": 607,
-        "experience": 3700881014,
-        "experience_exact": true,
-        "experience_source": "TibiaData/highscores"
-      },
-      "Javali do Batidao": {
-        "level": 586,
-        "experience": 3322587672,
-        "experience_exact": true,
-        "experience_source": "TibiaData/highscores"
-      },
-      "Nykor": {
-        "level": 189,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Arkervena": {
-        "level": 387,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Braiz da Lucas": {
-        "level": 97,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Cotrijal": {
-        "level": 268,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Deutcher": {
-        "level": 283,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Dolly Benzetacil": {
-        "level": 269,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Ed Tomasio": {
-        "level": 467,
-        "experience": 1679986031,
-        "experience_exact": true,
-        "experience_source": "TibiaData/highscores"
-      },
-      "Gepone": {
-        "level": 216,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Jovinin": {
-        "level": 191,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Krion Xavens": {
-        "level": 195,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Lugas": {
-        "level": 324,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Mal Upado": {
-        "level": 8,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Medioval": {
-        "level": 416,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Nico Eternity": {
-        "level": 365,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Professor of Solera": {
-        "level": 492,
-        "experience": 1960990895,
-        "experience_exact": true,
-        "experience_source": "TibiaData/highscores"
-      },
-      "Sapozilla": {
-        "level": 295,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Shutt Down": {
-        "level": 489,
-        "experience": 1925184311,
-        "experience_exact": true,
-        "experience_source": "TibiaData/highscores"
-      },
-      "Sir Bilu": {
-        "level": 106,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Tapa Monstro": {
-        "level": 431,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Walfor": {
-        "level": 193,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Dono de Terreno": {
-        "level": 8,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Lordebumbumole": {
-        "level": 192,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Mago de Chapeu": {
-        "level": 49,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Momolador": {
-        "level": 56,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Pluza Thunda": {
-        "level": 214,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Shyn Chan": {
-        "level": 139,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Verginia Junior": {
-        "level": 83,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Jeffer": {
-        "level": 609,
-        "experience": 3731979604,
-        "experience_exact": true,
-        "experience_source": "TibiaData/highscores"
-      },
-      "Ops Viny": {
-        "level": 409,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Radzera": {
-        "level": 255,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      },
-      "Rare Patezin": {
-        "level": 101,
-        "experience": null,
-        "experience_exact": false,
-        "experience_source": null
-      }
-    }
-  },
   "2026-12-17": {
     "captured_at": "2026-12-17T16:16:49.707900Z",
     "world": "Jadebra",
@@ -431,6 +215,228 @@
       },
       "Rare Patezin": {
         "level": 103,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      }
+    }
+  },
+  "2026-12-18": {
+    "captured_at": "2026-12-18T16:03:05.890004Z",
+    "world": "Jadebra",
+    "members": {
+      "Tenshoku": {
+        "level": 631,
+        "experience": 4147953109,
+        "experience_exact": true,
+        "experience_source": "TibiaData/highscores"
+      },
+      "Bella Longuinho": {
+        "level": 232,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Chines Protetor": {
+        "level": 609,
+        "experience": 3727853220,
+        "experience_exact": true,
+        "experience_source": "TibiaData/highscores"
+      },
+      "Javali do Batidao": {
+        "level": 588,
+        "experience": 3357503490,
+        "experience_exact": true,
+        "experience_source": "TibiaData/highscores"
+      },
+      "Nico Eternity": {
+        "level": 366,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Arkervena": {
+        "level": 387,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Braiz da Lucas": {
+        "level": 97,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Cotrijal": {
+        "level": 270,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Deutcher": {
+        "level": 286,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Dolly Benzetacil": {
+        "level": 272,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Ed Tomasio": {
+        "level": 470,
+        "experience": 1711025105,
+        "experience_exact": true,
+        "experience_source": "TibiaData/highscores"
+      },
+      "Gepone": {
+        "level": 216,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Jovinin": {
+        "level": 195,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Krion Xavens": {
+        "level": 196,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Lugas": {
+        "level": 324,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Mal Upado": {
+        "level": 8,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Medioval": {
+        "level": 420,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Professor of Solera": {
+        "level": 493,
+        "experience": 1974123905,
+        "experience_exact": true,
+        "experience_source": "TibiaData/highscores"
+      },
+      "Sapozilla": {
+        "level": 300,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Shutt Down": {
+        "level": 491,
+        "experience": 1957680791,
+        "experience_exact": true,
+        "experience_source": "TibiaData/highscores"
+      },
+      "Sir Bilu": {
+        "level": 107,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Tapa Monstro": {
+        "level": 432,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Walfor": {
+        "level": 193,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Dono de Terreno": {
+        "level": 8,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Lordebumbumole": {
+        "level": 192,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Mago de Chapeu": {
+        "level": 51,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Momolador": {
+        "level": 56,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Nykor": {
+        "level": 189,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Pluza Thunda": {
+        "level": 220,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Shyn Chan": {
+        "level": 139,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Verginia Junior": {
+        "level": 83,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Elite Jovinin": {
+        "level": 364,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Jeffer": {
+        "level": 608,
+        "experience": 3722652115,
+        "experience_exact": true,
+        "experience_source": "TibiaData/highscores"
+      },
+      "Ops Viny": {
+        "level": 410,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Radzera": {
+        "level": 257,
+        "experience": null,
+        "experience_exact": false,
+        "experience_source": null
+      },
+      "Rare Patezin": {
+        "level": 104,
         "experience": null,
         "experience_exact": false,
         "experience_source": null
